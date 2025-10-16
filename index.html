@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Personal Profile</title>
+  <style>
+    *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    }
+    body{
+    background-color: #f4f7fa;
+    line-height: 1.6;
+    color: #222;
+    }
+    header{
+    position: fixed;
+    width: 100%;
+    background-color: #265a6a;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    }
+
+    header h1{
+    font-size: 22px;
+    }
+    .container{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 120px 50px 50px; 
+    }
+    .profile-pic img{
+    width: 360px;
+    height: 400px;
+    border-radius: 12px;
+    border: 5px solid #265a6a;
+    object-fit: cover;
+    }
+    .bio{
+    max-width: 600px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .bio h2{
+    color: #265a6a;
+    font-size: xx-large;
+    margin-bottom: 10px;
+    text-align: center;
+    }
+    .bio h4{
+        text-align: center;
+    }
+    .bio h5{
+        text-align: center;
+        padding-bottom: 20px;
+        font-family: monospace;
+        text-transform: uppercase;
+        font-size: medium;
+    }
+
+    .bio h3{
+    color: #004080;
+    margin-top: 20px;
+    }
+
+    .bio p, .bio li{
+    font-size: 16px;
+    }
+    @media (max-width: 768px){
+    .container{
+        flex-direction: column;
+        align-items: center;
+        padding: 100px 20px;
+    }
+
+    .profile-pic{
+        margin-top: 40px;
+        margin-bottom: 20px; 
+    }
+
+    .profile-pic img{
+        width: 360px;
+        height: 400px;
+    }
+
+    header{
+        flex-direction: column;
+        align-items: flex-start;
+        position: fixed;
+        padding: 10px 15px;
+    }
+}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Personal Profile.</h1>
+  </header>
+  <main class="container">
+    <div class="profile-pic">
+        <img src="alex_profile_pic.jpg" alt="Profile Pic">
+    </div>
+    <div class="bio">
+        <h4>Hi everyone, I am</h4>
+        <h2> Alexander Boakai Sasay</h2>
+        <h5>Software Developer <b>|</b> Photographer</h5>
+        <p>
+            I am currently attending the University of Liberia, where I’m pursuing a degree in Software Engineering. I work as a 
+            Junior Backend Developer at Creator Matrix, where I help build and maintain software systems along with my teammates.
+             Outside of academics and work, I enjoy coding, playing basketball, and photography. I currently play for Highway Kings in the Liberia 
+            Basketball Association’s 1st Division League. During the 2024/25 season, I captained my team in the 2nd Division, leading us to a 
+            championship victory and promotion to the 1st Division.
+        </p> 
+      <h3> Skills</h3>
+      <ul>
+        <li>Zoho Deluge</li>
+        <li>Photography</li>
+        <li>Basketball, Football</li>
+      </ul>
+
+      <h3>Contact</h3>
+      <p>Email: alexander.sasay@student.ul.edu.lr </p>
+      <p>Phone: 0555203511</p>
+    </div>
+  </main>
+  <footer style="text-align: center;">&COPY; 2025 Alexander Boakai Sasay. All Rights Reserved.</p></footer>
+</body>
+</html>
